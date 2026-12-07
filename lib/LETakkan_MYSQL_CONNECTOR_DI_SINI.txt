@@ -1,0 +1,1 @@
+Unduh MySQL Connector/J dari situs resmi MySQL, lalu letakkan file JAR di folder ini dengan nama mysql-connector-j.jar.
