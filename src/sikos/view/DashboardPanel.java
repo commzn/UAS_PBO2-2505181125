@@ -29,7 +29,7 @@ public class DashboardPanel extends JPanel {
         }
 
         JTextArea info = new JTextArea(
-            "Selamat datang di SIKOS.\\nGunakan menu di atas untuk mengelola kamar, penyewa, penyewaan, tagihan, pembayaran, dan laporan."
+            "Selamat datang di SIKOS! Gunakan menu di atas untuk mengelola kamar, penyewa, penyewaan, tagihan, pembayaran, dan laporan."
         );
         info.setEditable(false);
         info.setOpaque(false);
